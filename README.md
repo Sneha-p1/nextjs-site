@@ -1,4 +1,4 @@
-# Symphonia - Digital First Media Company Website
+# Digital First Media Company Website
 
 A modern, interactive Next.js website featuring scroll-based 3D animations using Three.js.
 
